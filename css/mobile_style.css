@@ -1,0 +1,159 @@
+/** 
+    Author: NAN2195867
+    Course: CIS133DA, Section IN-V12
+    Lesson: 10
+    Mobile stylesheet: the browser loads this file when the screen is smaller than 450px wide (phones).
+**/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    margin: 0;
+}
+
+#wrapper {
+    background-color: #ddd;
+    margin-top: 50px;
+}
+
+/* Header Styles */
+header {
+    background: black url(../images/background.jpg) no-repeat center;
+    background-size: cover;
+    color: white;
+    margin: 0;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    margin: 0;
+}
+
+/* Navigation Bar Styles */
+
+nav ul {
+    list-style-type: none;
+    background-color: #2d3437;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    float: left;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+
+nav a:hover {
+    background-color: #135367;
+    color: #ffffff;
+}
+
+nav .right {
+    background-color: #E1693D;
+    color: #000000;
+    float: right;
+}
+
+nav .active {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+/* Mobile Header / Navigation changes
+   On a phone there is no room for the links in one row, so the nav is placed
+   back in the normal flow and each link is stacked as a full-width, centered
+   block that is easy to read and tap. The heading is smaller with less padding. */
+#wrapper {
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 1.6em;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+nav {
+    position: static;
+    width: 100%;
+}
+
+nav li,
+nav .right {
+    float: none;
+}
+
+nav a {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+
+/* Main Styles
+   main uses the full viewport width so nothing is cut off on small screens. */
+main {
+    padding: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Card Styles
+   Cards stack one per row at full width so each card displays completely.
+   The image is smaller and still floats left, leaving enough room for the text. */
+.card {
+    width: calc(100% - 20px);
+    margin: 10px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.card img {
+    float: left;
+    background-color: #ffd400;
+    padding: 10px;
+    width: 70px;
+    height: auto;
+    margin-right: 5px;
+}
+
+.card h2,
+.card p {
+    margin: 0;
+    padding: 6px 8px;
+}
+
+.card h2 {
+    font-size: 1em;
+}
+
+.card p {
+    font-size: 0.8em;
+    line-height: 1.4;
+}
+
+/* Footer Styles
+   Background color changed to orange to show the mobile media query is active. */
+footer {
+    background-color: #a8461f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+}
