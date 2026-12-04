@@ -1,7 +1,8 @@
 /** 
-    Author: 
-    Course: 
-    Lesson: 
+    Author: NAN2195867
+    Course: CIS133DA, Section IN-V12
+    Lesson: 10
+    Breakpoint: this default stylesheet is loaded for screens wider than 900px (desktops and large devices).
 **/
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -80,6 +81,44 @@ main {
     box-sizing: border-box;
     display: block;
     margin: 0 auto;
+    overflow: hidden; /* contains the floated cards */
+}
+
+/* Card Styles
+   Two cards sit side by side: 410px each + 10px margin on every side = 860px,
+   which matches the 860px of space inside main. */
+.card {
+    float: left;
+    width: 410px;
+    margin: 10px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    overflow: hidden;
+    min-height: 130px;
+}
+
+.card img {
+    float: left;
+    background-color: #ffd400;
+    padding: 15px;
+    width: 100px;
+    height: auto;
+    margin-right: 5px;
+}
+
+.card h2,
+.card p {
+    margin: 0;
+    padding: 8px 10px;
+}
+
+.card h2 {
+    font-size: 1.1em;
+}
+
+.card p {
+    font-size: 0.85em;
+    line-height: 1.4;
 }
 
 /* Footer Styles */
